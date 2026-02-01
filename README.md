@@ -71,7 +71,7 @@ sudo apt install -y poppler-utils
 ### 1) Clone repo
 
 ```bash
-git clone <your-repo-url>
+git clone git@github.com:xinodeprinz/pdf-cleaner.git
 cd pdf-cleaner
 ```
 
