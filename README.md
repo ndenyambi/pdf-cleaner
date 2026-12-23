@@ -52,7 +52,7 @@ sudo apt install -y poppler-utils python3-venv
 ### 1. Clone the Repository
 
 ```bash
-git clone git@github.com:xinodeprinz/pdf-cleaner.git
+git clone git@github.com:ndenyambi/pdf-cleaner.git
 cd pdf-cleaner
 ```
 
@@ -309,5 +309,7 @@ For issues or questions, please:
 3. Open a new issue with sample PDF if possible
 
 ---
+
+Developed by [Nfor Nde Nyambi](https://nde.ndetek.com)
 
 **Made with ❤️ for clean, professional documents**
